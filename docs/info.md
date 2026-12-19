@@ -9,11 +9,11 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Currently a placeholder counter design; will become a programmable protocol emulator.
 
 ## How to test
 
-Explain how to use your project
+Hold reset low, release it, watch uo_out count up.
 
 ## External hardware
 
